@@ -60,7 +60,7 @@ What the service stores, and for how long:
 
 **Never reaches the server:** your voice, chat messages, file names or contents, screen pixels, soundboard audio, and any Spotify, Deezer, Apple Music or SoundCloud link.
 
-**Third parties:** YouTube (a player only when a video or track is shared), the four music services above (only when you paste one of their links), one a-ads banner under the app, a time lookup at timeapi.io with no identifier, and Cloudflare, which hosts the app and its database.
+**Third parties:** YouTube (a player only when a video or track is shared), the four music services above (only when you paste one of their links), a time lookup at timeapi.io with no identifier, and Cloudflare, which hosts the app and its database.
 
 No cookies, no analytics, no tracking pixels, no third-party fonts.
 
@@ -80,7 +80,7 @@ One Cloudflare Worker and one small SQLite database. The Worker serves the page,
 
 ## FAQ
 
-**Is it free?** Yes, and it is paid for by one banner ad under the app.
+**Is it free?** Yes. There is no paid tier and no feature held back.
 
 **Do I need an account?** No. A channel name and, optionally, a display name.
 
