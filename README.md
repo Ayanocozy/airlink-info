@@ -3,7 +3,7 @@
 **A voice channel you open like a page.** airlink is a free online walkie-talkie that runs in a browser tab: pick a channel name, hold the button, and everyone in that channel hears you live. No account, no install, no recording.
 
 - Live app: **https://connect.airlink.workers.dev**
-- Information page (GitHub Pages): **https://ayanocozy.github.io/airlink-info/**
+- Information page: **https://ayanocozy.github.io/airlink-info/**
 
 > This repository is documentation only. The application’s source code is not published here; this is the part worth sharing — what the product is, what it does, and where its limits are.
 
@@ -29,7 +29,7 @@ It suits conversations that want a room more than a thread — a small team debu
 | | |
 | --- | --- |
 | Push-to-talk voice | Hold a button or the space bar to speak; a lock keeps the mic open. The microphone is closed when you are not talking. |
-| Up to 40 people | One channel holds forty; the real ceiling is much lower, because peer-to-peer audio costs each machine more with every person. |
+| Up to 40 people | One channel holds forty; the real ceiling is lower, because peer-to-peer audio costs each machine more with every person. |
 | Connection quality | Each person in the roster shows a live signal reading measured against their own browser. |
 | Text chat | Messages go straight to the other browsers in the channel. Nothing is saved, and a late joiner sees an empty log. |
 | File sharing | Files up to 5 MB are sent browser to browser, with progress and a download on the other side. |
