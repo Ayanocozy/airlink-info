@@ -1,0 +1,29 @@
+<section class='band' id='privacy'>
+  <div class='shell band-in'>
+    <p class='mark' aria-hidden='true'>守</p>
+    <div>
+      <h2>What the service stores</h2>
+      <table>
+        <caption>Every row has a lifetime</caption>
+        <thead><tr><th scope='col'>Stored</th><th scope='col'>Contents</th><th scope='col'>Lifetime</th></tr></thead>
+        <tbody>
+          <tr><td>Presence</td><td data-l='Contents'>room, a random id, your display name, last seen</td><td data-l='Lifetime'>25 seconds after the last signal</td></tr>
+          <tr><td>Handshakes</td><td data-l='Contents'>offers, answers, network candidates, talk flags</td><td data-l='Lifetime'>2 minutes</td></tr>
+          <tr><td>Player state</td><td data-l='Contents'>a video id, position, play or pause, a timestamp</td><td data-l='Lifetime'>6 hours</td></tr>
+          <tr><td>Channel visibility</td><td data-l='Contents'>the name, public or private, when it was last used</td><td data-l='Lifetime'>while in use; idle private rows after 30 days</td></tr>
+          <tr><td>The pages</td><td data-l='Contents'>the site’s own files</td><td data-l='Lifetime'>permanent</td></tr>
+        </tbody>
+      </table>
+      <p class='note'><b>Never reaches the server:</b> your voice, chat messages, file names or contents, screen pixels, soundboard audio, and any Spotify, Deezer, Apple Music or SoundCloud link.</p>
+      <p class='sub'>Third parties</p>
+      <ul class='plain'>
+        <li><b>YouTube</b> — an embedded player, only when a video or track is shared.</li>
+        <li><b>Spotify, Deezer, Apple Music, SoundCloud</b> — an embedded player, only when you paste a link from that service.</li>
+        <li><b>a-ads</b> — one banner under the app, in its own frame, which sees your IP address, browser and the page it sits in.</li>
+        <li><b>timeapi.io</b> — a time lookup on the front page, with no identifier and no account.</li>
+        <li><b>Cloudflare</b> — hosts the app and its database, and therefore sees ordinary request metadata.</li>
+      </ul>
+      <p style='margin-top:1.2rem'>airlink itself sets no cookies, runs no analytics, loads no third-party fonts and has no tracking pixels.</p>
+    </div>
+  </div>
+</section>
