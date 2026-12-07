@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang='en'>
+<head>
+<meta charset='utf-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
+<title>airlink — free browser push-to-talk voice channels</title>
+<meta name='description' content='airlink is a free online walkie-talkie in a browser tab: open a channel, hold the button, and the room hears you live. No account, no install, no recording.'>
+<meta name='color-scheme' content='dark light'>
+<meta name='theme-color' content='#101510'>
+<link rel='canonical' href='https://ayanocozy.github.io/airlink-info/'>
+<meta property='og:type' content='website'>
+<meta property='og:site_name' content='airlink'>
+<meta property='og:title' content='airlink — browser push-to-talk voice channels'>
+<meta property='og:description' content='Free browser walkie-talkie: a channel name, a talk key, nothing to install. Voice, chat, files and screens travel browser to browser.'>
+<meta property='og:url' content='https://ayanocozy.github.io/airlink-info/'>
+<meta name='twitter:card' content='summary'>
+<style>
+:root{--bg:#101510;--ink:#e0e4dc;--muted:#a3b0a4;--line:#2b352c;--mint:#9bd4a0;--onmint:#0c130d;--tint:#182019;--serif:Iowan Old Style,Palatino,Georgia,'Times New Roman',serif;--sans:system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}
+@media (prefers-color-scheme:light){:root{--bg:#f7fbf2;--ink:#14201a;--muted:#55635a;--line:#dfe7d9;--mint:#35693f;--onmint:#f7fbf2;--tint:#eef4ea}}
+*{box-sizing:border-box}
+html{color-scheme:dark light}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.62;-webkit-font-smoothing:antialiased}
+.wrap{max-width:760px;margin:0 auto;padding:0 24px}
+a{color:var(--mint)}
+.top{border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:baseline;gap:12px;padding:20px 24px}
+.brand{font-family:var(--serif);font-size:26px;letter-spacing:-.02em;color:var(--ink);text-decoration:none}
+.tag{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.hero{padding:56px 0 44px}
+.eyebrow{margin:0;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--mint)}
+h1{font-family:var(--serif);font-weight:600;font-size:clamp(2.1rem,6.2vw,3.2rem);line-height:1.07;letter-spacing:-.022em;margin:16px 0 18px;text-wrap:balance}
+.lede{margin:0;max-width:54ch;font-size:1.07rem;color:var(--muted)}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 0}
+.btn{display:inline-block;padding:13px 22px;border-radius:999px;font-weight:600;font-size:.95rem;text-decoration:none;background:var(--mint);color:var(--onmint)}
+.btn.ghost{background:none;color:var(--ink);border:1px solid var(--line)}
+.facts{list-style:none;display:flex;flex-wrap:wrap;gap:6px 20px;margin:30px 0 0;padding:0;font-size:.86rem;color:var(--muted)}
+section{padding:40px 0;border-top:1px solid var(--line)}
+h2{font-family:var(--serif);font-weight:600;font-size:clamp(1.45rem,3.6vw,1.9rem);letter-spacing:-.015em;margin:0 0 16px}
+h3{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:30px 0 10px}
+p{margin:0 0 14px}
+table{width:100%;border-collapse:collapse;font-size:.94rem;margin:8px 0 6px}
+th{text-align:left;font-size:.685rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:600;padding:0 14px 10px 0}
+td{padding:12px 14px 12px 0;border-top:1px solid var(--line);vertical-align:top;color:var(--muted)}
+td:first-child{width:36%;color:var(--ink);font-weight:600;padding-right:18px}
+.steps{counter-reset:s;list-style:none;margin:0;padding:0;display:grid;gap:16px}
+.steps li{counter-increment:s;position:relative;padding-left:40px}
+.steps li::before{content:counter(s);position:absolute;left:0;top:2px;width:26px;height:26px;border-radius:50%;background:var(--tint);color:var(--mint);display:grid;place-items:center;font-size:.8rem;font-weight:700}
+.note{background:var(--tint);border-left:3px solid var(--mint);padding:14px 16px;border-radius:0 10px 10px 0;font-size:.94rem;color:var(--ink);margin:20px 0 0}
+.plain{padding-left:20px;margin:0 0 14px}
+.plain li{margin-bottom:8px}
+details{border-top:1px solid var(--line);padding:14px 0}
+details[open] summary{color:var(--mint)}
+summary{cursor:pointer;font-weight:600}
+details p{margin:10px 0 0;color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:36px 0 64px;font-size:.88rem;color:var(--muted)}
+footer p{margin:0 0 8px}
+@media (max-width:560px){td:first-child{width:40%}.hero{padding-top:40px}}
+</style>
+</head>
+<body>
+<header class='top'><div class='wrap'><a class='brand' href='https://ayanocozy.github.io/airlink-info/'>airlink</a><span class='tag'>browser push-to-talk</span></div></header>
+<main class='wrap'>
+
+<section class='hero'>
+<p class='eyebrow'>Free, no account, no install</p>
+<h1>A voice channel you open like a page.</h1>
+<p class='lede'>airlink is a free online walkie-talkie for the browser. Pick a channel name, hold the button, and everyone in that channel hears you live — with nothing recorded and nothing to sign up for.</p>
+<div class='actions'><a class='btn' href='https://connect.airlink.workers.dev'>Open airlink</a><a class='btn ghost' href='#features'>See every feature</a></div>
+<ul class='facts'><li>Peer-to-peer voice</li><li>Chat, files, screens</li><li>Watch and listen together</li><li>Works on phones</li></ul>
+</section>
+
+<section id='what'>
+<h2>What it is</h2>
+<p>A channel is just a name: two to thirty-two characters of letters, numbers, a dash or an underscore. Whoever opens the same name lands in the same room. Voice travels peer to peer over WebRTC — the technology already inside every current browser — so airlink’s server never carries your audio. It helps two browsers find each other, then gets out of the way.</p>
+<p>That is also why a channel ends when the last person leaves. There is no recording, no archive and no account holding the history: what was said exists only while people are in the room.</p>
+<p>It suits conversations that want a room more than a thread — a small team debugging together, friends watching the same match, a study group keeping each other company, a squad that needs a channel up in five seconds and gone when the match ends.</p>
+</section>
+
+<section id='how'>
+<h2>How a session works</h2>
+<ol class='steps'>
+<li><strong>Name the channel.</strong> And, if you want one, a display name — that is what the roster shows.</li>
+<li><strong>Choose who can find it.</strong> Private is the default: not listed anywhere, its link is the only way in. Public adds it to the channel directory.</li>
+<li><strong>Join and talk.</strong> Hold the button or the space bar, or lock the microphone with L for a long call. Everyone in the channel hears you live.</li>
+<li><strong>Invite or leave.</strong> “Copy channel link” copies the invite, and the address bar carries the channel too. Leaving stops every stream on your device.</li>
+</ol>
+</section>
+
+<section id='features'>
+<h2>Every feature</h2>
+<table>
+<thead><tr><th scope='col'>Feature</th><th scope='col'>What it does</th></tr></thead>
+<tbody>
+<tr><td>Push-to-talk voice</td><td>Hold a button or the space bar to speak, or lock the mic open with L. The microphone is closed when you are not talking.</td></tr>
+<tr><td>Up to 40 people</td><td>One channel holds forty. The real ceiling is lower, because peer-to-peer audio costs each machine more with every extra person.</td></tr>
+<tr><td>Connection quality</td><td>Every person in the roster shows a live signal reading measured against their own browser, so a bad line is visible before it becomes a problem.</td></tr>
+<tr><td>Text chat</td><td>Messages go straight to the other browsers in the channel. Nothing is saved, and a late joiner sees an empty log.</td></tr>
+<tr><td>File sharing</td><td>Files up to 5 MB are sent browser to browser, with a progress line and a download on the receiving side. Nothing is uploaded.</td></tr>
+<tr><td>Screen sharing</td><td>Share a tab, a window or the whole desktop: picture only, up to four viewers, no recording.</td></tr>
+<tr><td>Soundboard</td><td>Eight sounds generated in the browser and mixed into your outgoing voice, so the whole channel hears them.</td></tr>
+<tr><td>Watch together</td><td>A YouTube video or playlist plays in every member’s browser at the same second, and play or pause follows the room.</td></tr>
+<tr><td>Listen together</td><td>Music for the channel: YouTube and YouTube Music sync like the video player, with their own volume control remembered on your device.</td></tr>
+<tr><td>Private and public channels</td><td>Private rooms are unlisted and reachable only by link. Public rooms join the directory: the eight built-in channels plus up to sixteen asked-for ones.</td></tr>
+<tr><td>Channel directory</td><td>Three orders — Recommended, Recent and Most people — computed from real occupancy and last use. A count appears only when someone is really there.</td></tr>
+<tr><td>Invite link</td><td>One button copies the channel link, and joining writes the channel into the address bar, so a copied tab is a working invitation.</td></tr>
+<tr><td>Phone first</td><td>One column that works at 390 px, a dark theme by default, and a light theme that follows the system setting.</td></tr>
+</tbody>
+</table>
+</section>
+
+<section id='media'>
+<h2>Watch together, listen together</h2>
+<p><strong>Watch together</strong> keeps its own player, separate from the music. Paste a YouTube video or playlist and it starts in every member’s browser at the same second; anyone can pause or resume and the whole room follows. A late joiner lands on the current second rather than the beginning, and a playlist follows the index the room published instead of wherever a personal autoplay drifted.</p>
+<p><strong>Listen together</strong> does the same for music, with its own volume slider — from silent to full, remembered on your device, never sent to the room. YouTube and YouTube Music sync. Spotify, Deezer, Apple Music and SoundCloud links open a player on your device only: those players belong to one person’s account, and browser security stops a page from driving them. The label under the player always says which case you are in.</p>
+</section>
+
+<section id='privacy'>
+<h2>What the service stores</h2>
+<table>
+<thead><tr><th scope='col'>Stored</th><th scope='col'>Contents</th><th scope='col'>Lifetime</th></tr></thead>
+<tbody>
+<tr><td>Presence</td><td>room, a random id, your display name, last seen</td><td>25 seconds after the last signal</td></tr>
+<tr><td>Handshakes</td><td>offers, answers, network candidates, talk flags</td><td>2 minutes</td></tr>
+<tr><td>Player state</td><td>a video id, position, play or pause, a timestamp</td><td>6 hours</td></tr>
+<tr><td>Channel visibility</td><td>the name, public or private, when it was last used</td><td>while in use; idle private rows after 30 days</td></tr>
+<tr><td>The pages</td><td>the site’s own files</td><td>permanent</td></tr>
+</tbody>
+</table>
+<p class='note'><strong>Never reaches the server:</strong> your voice, chat messages, file names or contents, screen pixels, soundboard audio, and any Spotify, Deezer, Apple Music or SoundCloud link.</p>
+<h3>Third parties</h3>
+<ul class='plain'>
+<li><strong>YouTube</strong> — an embedded player, only when a video or track is shared.</li>
+<li><strong>Spotify, Deezer, Apple Music, SoundCloud</strong> — an embedded player, only when you paste a link from that service.</li>
+<li><strong>a-ads</strong> — one banner under the app, in its own frame, which sees your IP address, browser and the page it sits in.</li>
+<li><strong>timeapi.io</strong> — a time lookup on the front page, with no identifier and no account.</li>
+<li><strong>Cloudflare</strong> — hosts the app and its database, and therefore sees ordinary request metadata.</li>
+</ul>
+<p>airlink itself sets no cookies, runs no analytics, loads no third-party fonts and has no tracking pixels.</p>
+</section>
+
+<section id='limits'>
+<h2>Limits, stated plainly</h2>
+<ul class='plain'>
+<li>40 people per channel, with a soft cap that simultaneous joins can briefly exceed.</li>
+<li>No relay server: two people behind strict corporate NATs can fail to connect even though both are online.</li>
+<li>Screen sharing is picture only, up to four viewers at once.</li>
+<li>Music from Spotify, Deezer, Apple Music and SoundCloud plays on one device and never enters the room.</li>
+<li>“Private” means unlisted, not locked — anyone with the link can join; there is no passcode.</li>
+<li>No accounts, no moderation tools, no chat history.</li>
+<li>On a phone the tab has to stay open, and the screen on, for the call to continue.</li>
+</ul>
+</section>
+
+<section id='faq'>
+<h2>Questions</h2>
+<details><summary>Is airlink free?</summary><p>Yes. There is no paid tier, and the app is paid for by one banner ad under it.</p></details>
+<details><summary>Do I need an account?</summary><p>No. A channel name and, if you want one, a display name. Nothing else, no email, no password.</p></details>
+<details><summary>Can I record a conversation?</summary><p>airlink cannot record and stores no audio. There is no recording button on either side of the call.</p></details>
+<details><summary>Does it work on a phone?</summary><p>Yes, as a web page, in one column built for a 390 px screen. The tab has to stay open for the call to continue.</p></details>
+<details><summary>Who can hear me?</summary><p>Only the people in your channel. Because the audio connects browsers directly, they can see the IP address your connection comes from — the same as any peer-to-peer call.</p></details>
+<details><summary>Where is the source code?</summary><p>Not published. This page documents what the product is and does; the app itself runs at <a href='https://connect.airlink.workers.dev'>connect.airlink.workers.dev</a>.</p></details>
+</section>
+
+</main>
+
+<footer><div class='wrap'>
+<p><strong>airlink</strong> — free browser push-to-talk voice channels.</p>
+<p><a href='https://connect.airlink.workers.dev'>The live app</a> · <a href='https://github.com/Ayanocozy/airlink-info'>This page on GitHub</a></p>
+<p>Documentation only: the application’s source code is not published here. Last updated December 2026.</p>
+</div></footer>
+
+<script type='application/ld+json'>{"@context":"https://schema.org","@type":"WebApplication","name":"airlink","url":"https://connect.airlink.workers.dev","applicationCategory":"CommunicationApplication","operatingSystem":"Any","description":"Free browser push-to-talk voice channels with peer-to-peer audio.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+</body>
+</html>
